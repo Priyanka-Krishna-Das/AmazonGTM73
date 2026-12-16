@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
+<suite name="MyTestSuite" parallel="tests" thread-count="2">
+<!-- Cross Broser and paralel (if remove parrallel and thread then this will convert to cross browser)-->
 <listeners>
         <listener class-name="Utility.ListenerLogic"/>
     </listeners>
@@ -13,5 +14,13 @@
 		</classes>
 	</test> <!--
 	Test -->
+	<test name="MyTest webkit">
+    <parameter name="browser" value="webkit"></parameter>
+        <classes>
+			<class name="TestCases.TC_001_Login" />
+			<class name="TestCases.TC_002_Logout" />
+			<class name="TestCases.TC_003_SearchUsingExcel" />
+		</classes>
+    </test>
 </suite> <!--
 Suite -->

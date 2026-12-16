@@ -9,7 +9,7 @@
     <classes>
       <class name="TestCases.TC_003_SearchUsingExcel">
         <methods>
-          <include name="searchProductOnAmazon" invocation-numbers="2"/>
+          <include name="searchProductOnAmazon"/>
           <include name="setup"/>
         </methods>
       </class> <!-- TestCases.TC_003_SearchUsingExcel -->

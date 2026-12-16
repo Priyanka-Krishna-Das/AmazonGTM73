@@ -34,6 +34,20 @@ public class BaseClass extends ListenerLogic{
 
 			System.out.println("Launched Browser");
 		}
+		
+		else if(browser.equals("webkit"))
+		{
+			play = Playwright.create();
+			br= play.chromium().launch(new LaunchOptions().setHeadless(false));
+			bc= br.newContext();
+			pg= br.newPage();
+			
+			ListenerLogic.pg = pg;
+			
+			pg.navigate("https://www.amazon.in/");
+
+			System.out.println("Launched Browser");
+		}
 	}
 	
 

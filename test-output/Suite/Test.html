@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>2/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Dec 14 22:54:34 IST 2026</td>
+<td>Started on:</td><td>Wed Dec 16 00:08:19 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>1 seconds (1439 ms)</td>
+<tr><td>Total time:</td><td>67 seconds (67824 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -77,14 +77,18 @@ function toggleAllBoxes() {
 </tr>
 <tr>
 <td title='TestCases.TC_003_SearchUsingExcel.searchProductOnAmazon()'><b>searchProductOnAmazon</b><br>Test class: TestCases.TC_003_SearchUsingExcel</td>
-<td><div><pre>java.lang.RuntimeException: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+<td><div><pre>java.lang.RuntimeException: java.io.FileNotFoundException: D:\Java-Grotech\Amazon\target\TestData\AmazonSearchProductFramework.xlsx (The system cannot find the path specified)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
-Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
-	at Utility.ExcelFileReader.getExcelData(ExcelFileReader.java:36)
+Caused by: java.io.FileNotFoundException: D:\Java-Grotech\Amazon\target\TestData\AmazonSearchProductFramework.xlsx (The system cannot find the path specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.&lt;init&gt;(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.&lt;init&gt;(FileInputStream.java:109)
+	at Utility.ExcelFileReader.getExcelData(ExcelFileReader.java:14)
 	at TestCases.TC_003_SearchUsingExcel.getData(TC_003_SearchUsingExcel.java:34)
 	... 25 more
-... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2022689531", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2022689531'><pre>java.lang.RuntimeException: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1165791284", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1165791284'><pre>java.lang.RuntimeException: java.io.FileNotFoundException: D:\Java-Grotech\Amazon\target\TestData\AmazonSearchProductFramework.xlsx (The system cannot find the path specified)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:58)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
 	at org.testng.internal.Parameters.handleParameters(Parameters.java:809)
@@ -111,8 +115,12 @@ Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for l
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
-	at Utility.ExcelFileReader.getExcelData(ExcelFileReader.java:36)
+Caused by: java.io.FileNotFoundException: D:\Java-Grotech\Amazon\target\TestData\AmazonSearchProductFramework.xlsx (The system cannot find the path specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.&lt;init&gt;(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.&lt;init&gt;(FileInputStream.java:109)
+	at Utility.ExcelFileReader.getExcelData(ExcelFileReader.java:14)
 	at TestCases.TC_003_SearchUsingExcel.getData(TC_003_SearchUsingExcel.java:34)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
@@ -122,7 +130,40 @@ Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for l
 	... 25 more
 </pre></div></td>
 <td>0</td>
-<td>TestCases.TC_003_SearchUsingExcel@4fb0f2b9</td></tr>
+<td>TestCases.TC_003_SearchUsingExcel@6302bbb1</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='TestCases.TC_002_Logout.logout()'><b>logout</b><br>Test class: TestCases.TC_002_Logout<br/>
+<a href="#Output-1111613684" onClick='toggleBox("Output-1111613684", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1111613684" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1111613684">
+Test Case is passed<br/>
+</div>
+</td>
+<td></td>
+<td>23</td>
+<td>TestCases.TC_002_Logout@c8c12ac</td></tr>
+<tr>
+<td title='TestCases.TC_001_Login.login()'><b>login</b><br>Test class: TestCases.TC_001_Login<br/>
+<a href="#Output-34871826" onClick='toggleBox("Output-34871826", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-34871826" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-34871826">
+Test Case is passed<br/>
+</div>
+</td>
+<td></td>
+<td>11</td>
+<td>TestCases.TC_001_Login@4cc451f2</td></tr>
 </table><p>
 </body>
 </html>
