@@ -38,7 +38,7 @@ public class BaseClass extends ListenerLogic{
 		else if(browser.equals("webkit"))
 		{
 			play = Playwright.create();
-			br= play.chromium().launch(new LaunchOptions().setHeadless(false));
+			br= play.webkit().launch(new LaunchOptions().setHeadless(false));
 			bc= br.newContext();
 			pg= br.newPage();
 			
